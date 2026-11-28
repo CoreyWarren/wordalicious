@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="night_background">#FF141417</color>
+    <color name="icon_background">#FF5B3FD9</color>
+    <color name="icon_tile">#FF3FA35B</color>
+</resources>
